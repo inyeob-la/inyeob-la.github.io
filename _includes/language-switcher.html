@@ -1,0 +1,16 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign translations = site.pages | where: "translation_key", page.translation_key %}
+<nav class="language-switcher {{ include.class }}" aria-label="Language">
+  {% assign language_codes = "en,ko,ja" | split: "," %}
+  {% for code in language_codes %}
+    {% assign translation = translations | where: "lang", code | first %}
+    {% if translation %}
+      {% case code %}
+        {% when "ko" %}{% assign language_name = "한국어" %}
+        {% when "ja" %}{% assign language_name = "日本語" %}
+        {% else %}{% assign language_name = "EN" %}
+      {% endcase %}
+      <a href="{{ translation.url | relative_url }}" lang="{{ code }}"{% if current_lang == code %} aria-current="page"{% endif %}>{{ language_name }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
+    {% endif %}
+  {% endfor %}
+</nav>

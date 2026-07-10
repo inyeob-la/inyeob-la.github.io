@@ -1,37 +1,64 @@
 ---
+layout: portfolio
 title: "Research"
 permalink: /research/
-author_profile: true
+author_profile: false
+lang: en
+translation_key: research
+description: "Research on cloud microphysics, aerosol–cloud interactions, LES–SDM, marine stratocumulus, and cloud chamber simulations."
 ---
 
-<div style="padding: 1.4rem 1.6rem; margin-bottom: 1.8rem; border-radius: 14px; background: #f6f8fa; border-left: 5px solid #4b6f8f;">
-  <p style="margin: 0 0 0.4rem 0; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; color: #667085;">Research overview</p>
-  <h1 style="margin: 0 0 0.8rem 0; font-size: 1.85rem; line-height: 1.25;">Cloud microphysics and super-droplet modeling</h1>
-  <p style="margin: 0; font-size: 1.05rem; line-height: 1.65;">My research focuses on cloud microphysics, aerosol-cloud interactions, turbulence, and atmospheric modeling.</p>
-</div>
+<header class="page-intro">
+  <div>
+    <p class="eyebrow">Research</p>
+    <h1>Cloud particles in motion</h1>
+  </div>
+  <p class="page-intro__summary">My research combines observation, controlled laboratory settings, and particle-based numerical models to understand how microscopic processes organize cloud systems.</p>
+</header>
 
-At the University of Hyogo, I work on super-droplet modeling of cloud microphysical processes under the supervision of Prof. Shin-ichiro Shima.
+<ol class="topic-list" aria-label="Research topics">
+  <li class="topic-item">
+    <span class="topic-item__number">01</span>
+    <h2>Cloud chamber simulations</h2>
+    <div class="topic-item__copy">
+      <p>Numerical simulations of laboratory cloud environments, including convection and expansion chamber configurations, provide a controlled setting for studying cloud particle formation and growth.</p>
+      <p class="topic-item__meta">Methods · chamber dynamics · aerosol activation · particle growth</p>
+    </div>
+  </li>
+  <li class="topic-item">
+    <span class="topic-item__number">02</span>
+    <h2>LES–SDM modeling</h2>
+    <div class="topic-item__copy">
+      <p>Large-eddy simulation with the super-droplet method represents aerosol-dependent droplet activation, condensational growth, ice growth, and cloud microphysical variability in a Lagrangian framework.</p>
+      <p class="topic-item__meta">Methods · large-eddy simulation · super-droplet method</p>
+    </div>
+  </li>
+  <li class="topic-item">
+    <span class="topic-item__number">03</span>
+    <h2>Marine stratocumulus</h2>
+    <div class="topic-item__copy">
+      <p>Observational analyses of marine stratocumulus campaigns focus on entrainment, mixing, and vertical variations in cloud microphysical properties.</p>
+      <p class="topic-item__meta">Observations · entrainment · mixing · vertical structure</p>
+    </div>
+  </li>
+  <li class="topic-item">
+    <span class="topic-item__number">04</span>
+    <h2>Aerosol–cloud interactions</h2>
+    <div class="topic-item__copy">
+      <p>I study how aerosol number concentration, composition, and turbulent transport alter cloud structure, precipitation processes, and cloud optical properties.</p>
+      <p class="topic-item__meta">Processes · aerosols · turbulence · precipitation · optics</p>
+    </div>
+  </li>
+</ol>
 
-## Research topics
-
-<div style="display: grid; grid-template-columns: 1fr; gap: 1.1rem; margin-top: 1rem;">
-  <section style="padding: 1.1rem 1.25rem; border: 1px solid #d0d7de; border-radius: 12px; background: #ffffff;">
-    <h3 style="margin-top: 0; margin-bottom: 0.45rem; font-size: 1.15rem;">Cloud chamber simulations</h3>
-    <p style="margin: 0; line-height: 1.65;">Numerical simulations of laboratory cloud chamber environments, including convection and expansion chamber configurations.</p>
-  </section>
-
-  <section style="padding: 1.1rem 1.25rem; border: 1px solid #d0d7de; border-radius: 12px; background: #ffffff;">
-    <h3 style="margin-top: 0; margin-bottom: 0.45rem; font-size: 1.15rem;">LES-SDM modeling</h3>
-    <p style="margin: 0; line-height: 1.65;">Large-eddy simulation and the super-droplet method for aerosol-dependent droplet activation, condensational growth, ice growth, and cloud microphysical variability.</p>
-  </section>
-
-  <section style="padding: 1.1rem 1.25rem; border: 1px solid #d0d7de; border-radius: 12px; background: #ffffff;">
-    <h3 style="margin-top: 0; margin-bottom: 0.45rem; font-size: 1.15rem;">Marine stratocumulus clouds</h3>
-    <p style="margin: 0; line-height: 1.65;">Observational analysis of marine stratocumulus cloud campaigns, with a focus on entrainment, mixing, and vertical variations of cloud microphysical properties.</p>
-  </section>
-
-  <section style="padding: 1.1rem 1.25rem; border: 1px solid #d0d7de; border-radius: 12px; background: #ffffff;">
-    <h3 style="margin-top: 0; margin-bottom: 0.45rem; font-size: 1.15rem;">Aerosol-cloud interactions</h3>
-    <p style="margin: 0; line-height: 1.65;">Effects of aerosol number concentration, composition, and turbulent transport on cloud structure, precipitation processes, and cloud optical properties.</p>
-  </section>
-</div>
+<section class="content-section" aria-labelledby="research-contact-heading">
+  <div class="content-section__label">
+    <p class="eyebrow">Collaboration</p>
+    <h2 id="research-contact-heading">Discuss research</h2>
+  </div>
+  <div class="contact-panel">
+    <h2>Questions and collaborations are welcome.</h2>
+    <p>Please get in touch about related modeling, observational, or laboratory research.</p>
+    <div class="page-actions"><a class="button-link" href="{{ '/contact/' | relative_url }}">Contact</a></div>
+  </div>
+</section>

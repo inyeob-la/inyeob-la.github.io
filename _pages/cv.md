@@ -1,40 +1,57 @@
 ---
-layout: archive
+layout: portfolio
 title: "CV"
 permalink: /cv/
-author_profile: true
+author_profile: false
+lang: en
+translation_key: cv
+description: "Curriculum vitae for Inyeob La."
 redirect_from:
   - /resume
 ---
 
-## Current position
+<header class="page-intro">
+  <div>
+    <p class="eyebrow">Curriculum vitae</p>
+    <h1>Experience &amp; education</h1>
+  </div>
+  <p class="page-intro__summary">Academic appointments, education, and research areas in atmospheric science and cloud microphysics.</p>
+</header>
 
-**2026.03 - Present**  
-Specially Appointed Assistant Professor  
-Graduate School of Information Science, University of Hyogo, Kobe, Japan  
-Working with Prof. Shin-ichiro Shima
+<section class="content-section" aria-labelledby="positions-heading">
+  <div class="content-section__label"><p class="eyebrow">Career</p><h2 id="positions-heading">Positions</h2></div>
+  <ol class="timeline">
+    <li class="timeline-item">
+      <span class="timeline-item__date">2026.03 — Present</span>
+      <div><h3>Specially Appointed Assistant Professor</h3><p>Graduate School of Information Science, University of Hyogo · Kobe, Japan<br>Shima Research Group</p></div>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-item__date">2024.03 — 2026.02</span>
+      <div><h3>Postdoctoral Researcher</h3><p>Climate &amp; Environmental Research Institute, Korea Institute of Science and Technology (KIST) · Seoul, Republic of Korea</p></div>
+    </li>
+  </ol>
+</section>
 
-## Previous position
+<section class="content-section" aria-labelledby="education-heading">
+  <div class="content-section__label"><p class="eyebrow">Training</p><h2 id="education-heading">Education</h2></div>
+  <ol class="timeline">
+    <li class="timeline-item">
+      <span class="timeline-item__date">2017.03 — 2024.02</span>
+      <div><h3>M.S.–Ph.D. Integrated Program</h3><p>Department of Atmospheric Sciences, Yonsei University · Seoul, Republic of Korea</p></div>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-item__date">2013.03 — 2017.02</span>
+      <div><h3>B.S. in Atmospheric Sciences</h3><p>Yonsei University · Seoul, Republic of Korea</p></div>
+    </li>
+  </ol>
+</section>
 
-**2024.03 - 2026.02**  
-Postdoctoral Researcher  
-Climate & Environmental Research Institute, Korea Institute of Science and Technology (KIST), Seoul, Republic of Korea
-
-## Education
-
-**2017.03 - 2024.02**  
-Master/Doctor Unified Course, Department of Atmospheric Sciences  
-Yonsei University, Seoul, Republic of Korea
-
-**2013.03 - 2017.02**  
-B.S., Department of Atmospheric Sciences  
-Yonsei University, Seoul, Republic of Korea
-
-## Research interests
-
-- Cloud microphysics
-- Aerosol-cloud interactions
-- Entrainment and mixing
-- Laboratory cloud chamber experiments
-- LES-SDM modeling
-- Marine stratocumulus clouds
+<section class="content-section" aria-labelledby="expertise-heading">
+  <div class="content-section__label"><p class="eyebrow">Expertise</p><h2 id="expertise-heading">Research areas</h2></div>
+  <div>
+    <p class="prose-copy">My research spans cloud microphysical processes, particle-based atmospheric modeling, laboratory experiments, and observational analysis.</p>
+    <ul class="keyword-list">
+      <li>Cloud microphysics</li><li>Aerosol–cloud interactions</li><li>Entrainment &amp; mixing</li><li>Cloud chambers</li><li>LES–SDM</li><li>Marine stratocumulus</li>
+    </ul>
+  </div>
+</section>

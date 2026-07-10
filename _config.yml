@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Inyeob La"
 title_separator          : "-"
 name                     : &name "Inyeob La"
-description              : &description "Personal academic website focused on cloud microphysics, aerosol-cloud interactions, turbulence, and atmospheric modeling."
+description              : &description "Academic profile of Inyeob La, researching cloud microphysics, aerosol–cloud interactions, and Lagrangian particle-based cloud modeling."
 url                      : https://iyna481.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "iyna481/iyna481.github.io"
@@ -22,7 +22,7 @@ repository               : "iyna481/iyna481.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           :
   name             : "Inyeob La"
   pronouns         :
   bio              : "Cloud microphysics · Aerosol-cloud interactions"
@@ -124,7 +124,7 @@ comments:
         options:
           format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true
   path                   : # blank (default) uses feed.xml
 
 
@@ -142,13 +142,13 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_image                 : "/images/og-card.jpg"
+og_description           : "Inyeob La — Cloud Microphysics · LES–SDM"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person
+  name                   : "Inyeob La"
   links: # An array of links to social media profiles
 
 
@@ -253,7 +253,7 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
+      author_profile: false
   # _teaching
   - scope:
       path: ""

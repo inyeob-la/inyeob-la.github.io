@@ -1,15 +1,41 @@
-# Header navigation links
-# The site title on the left already works as the Home link.
-
-main:
-  - title: "Research"
+en:
+  - key: research
+    title: "Research"
     url: /research/
-
-  - title: "Publications"
+  - key: publications
+    title: "Publications"
     url: /publications/
-
-  - title: "CV"
+  - key: cv
+    title: "CV"
     url: /cv/
-
-  - title: "Contact"
+  - key: contact
+    title: "Contact"
     url: /contact/
+
+ko:
+  - key: research
+    title: "연구"
+    url: /ko/research/
+  - key: publications
+    title: "논문"
+    url: /ko/publications/
+  - key: cv
+    title: "CV"
+    url: /ko/cv/
+  - key: contact
+    title: "연락처"
+    url: /ko/contact/
+
+ja:
+  - key: research
+    title: "研究"
+    url: /ja/research/
+  - key: publications
+    title: "論文"
+    url: /ja/publications/
+  - key: cv
+    title: "CV"
+    url: /ja/cv/
+  - key: contact
+    title: "連絡先"
+    url: /ja/contact/
