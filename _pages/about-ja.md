@@ -25,7 +25,7 @@ description: "兵庫県立大学で雲微物理、エアロゾル–雲相互作
   </div>
 
   <figure class="home-hero__visual">
-    <img src="{{ '/images/clouds-nasa.jpg' | relative_url }}" alt="太平洋上のオープンセルとクローズドセルの雲を捉えた衛星画像">
+    <img src="{{ '/images/clouds-pacific.jpg' | relative_url }}" alt="太平洋上のオープンセルとクローズドセルの雲を捉えた衛星画像">
     <figcaption>Terra MODIS画像: <a href="https://visibleearth.nasa.gov/images/136245/open-cell-and-closed-cell-clouds-pacific-ocean/136247l" target="_blank" rel="noopener noreferrer">NASA Visible Earth</a> · LANCE/EOSDIS Rapid Response.</figcaption>
   </figure>
 </section>

@@ -28,7 +28,7 @@ redirect_from:
   </div>
 
   <figure class="home-hero__visual">
-    <img src="{{ '/images/clouds-nasa.jpg' | relative_url }}" alt="Satellite view of open-cell and closed-cell clouds over the Pacific Ocean">
+    <img src="{{ '/images/clouds-pacific.jpg' | relative_url }}" alt="Satellite view of open-cell and closed-cell clouds over the Pacific Ocean">
     <figcaption>Terra MODIS image: <a href="https://visibleearth.nasa.gov/images/136245/open-cell-and-closed-cell-clouds-pacific-ocean/136247l" target="_blank" rel="noopener noreferrer">NASA Visible Earth</a> · LANCE/EOSDIS Rapid Response.</figcaption>
   </figure>
 </section>

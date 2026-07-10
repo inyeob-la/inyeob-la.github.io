@@ -25,7 +25,7 @@ description: "효고현립대학교에서 구름 미세물리, 에어로졸–�
   </div>
 
   <figure class="home-hero__visual">
-    <img src="{{ '/images/clouds-nasa.jpg' | relative_url }}" alt="태평양 상공의 열린 셀과 닫힌 셀 구름을 촬영한 위성 영상">
+    <img src="{{ '/images/clouds-pacific.jpg' | relative_url }}" alt="태평양 상공의 열린 셀과 닫힌 셀 구름을 촬영한 위성 영상">
     <figcaption>Terra MODIS 영상: <a href="https://visibleearth.nasa.gov/images/136245/open-cell-and-closed-cell-clouds-pacific-ocean/136247l" target="_blank" rel="noopener noreferrer">NASA Visible Earth</a> · LANCE/EOSDIS Rapid Response.</figcaption>
   </figure>
 </section>
