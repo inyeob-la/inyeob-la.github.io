@@ -1,6 +1,6 @@
 ---
 layout: portfolio
-title: "Inyeob La"
+title: "雲微物理研究"
 permalink: /ja/
 author_profile: false
 lang: ja

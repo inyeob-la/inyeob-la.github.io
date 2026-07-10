@@ -1,6 +1,6 @@
 ---
 layout: portfolio
-title: "Inyeob La"
+title: "구름 미세물리 연구"
 permalink: /ko/
 author_profile: false
 lang: ko
