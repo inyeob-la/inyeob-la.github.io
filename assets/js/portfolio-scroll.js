@@ -56,7 +56,10 @@
     var easing = Math.min(0.21, 0.105 + Math.abs(distance) / 3200);
     var nextY = currentY + distance * easing;
 
-    if (Math.abs(distance) < 0.6) {
+    // Some browsers expose scrollY as whole pixels. Finish when the next
+    // eased step would round back to the current position, so the animation
+    // cannot linger a few pixels short of its target.
+    if (Math.abs(distance) < 0.6 || Math.round(nextY) === Math.round(currentY)) {
       window.scrollTo(0, targetY);
       frame = 0;
       root.classList.remove("js-momentum-scroll");
