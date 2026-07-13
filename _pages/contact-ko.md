@@ -8,7 +8,7 @@ translation_key: contact
 description: "Inyeob La의 연락처와 학술 프로필."
 ---
 
-<header class="page-intro"><div><p class="eyebrow">연락처</p><h1>연락해 주세요.</h1></div><p class="page-intro__summary">연구 질문, 학술 공동연구, 관련 문의는 이메일로 보내 주시면 됩니다.</p></header>
+<header class="page-intro"><div><p class="eyebrow">연락처</p><h1>연구 문의 및 공동연구</h1></div><p class="page-intro__summary">연구 관련 질문과 공동연구 제안은 이메일로 보내 주십시오.</p></header>
 
 <section class="content-section" aria-labelledby="contact-details-heading">
   <div class="content-section__label"><p class="eyebrow">정보</p><h2 id="contact-details-heading">연락처</h2></div>

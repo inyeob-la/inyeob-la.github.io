@@ -8,7 +8,7 @@ translation_key: contact
 description: "Inyeob Laの連絡先と研究者プロフィール。"
 ---
 
-<header class="page-intro"><div><p class="eyebrow">連絡先</p><h1>お問い合わせ</h1></div><p class="page-intro__summary">研究に関するご質問、学術的な共同研究、その他のお問い合わせはメールでご連絡ください。</p></header>
+<header class="page-intro"><div><p class="eyebrow">連絡先</p><h1>研究に関するお問い合わせ・共同研究</h1></div><p class="page-intro__summary">研究に関するご質問や共同研究のご相談は、メールにてご連絡ください。</p></header>
 
 <section class="content-section" aria-labelledby="contact-details-heading">
   <div class="content-section__label"><p class="eyebrow">情報</p><h2 id="contact-details-heading">連絡先</h2></div>

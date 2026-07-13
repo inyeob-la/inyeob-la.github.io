@@ -9,7 +9,7 @@ description: "Contact information and academic profile links for Inyeob La."
 ---
 
 <header class="page-intro">
-  <div><p class="eyebrow">Contact</p><h1>Let’s connect.</h1></div>
+  <div><p class="eyebrow">Contact</p><h1>Research inquiries &amp; collaboration</h1></div>
   <p class="page-intro__summary">For research questions, academic collaboration, or related inquiries, email is the best way to reach me.</p>
 </header>
 
