@@ -5,7 +5,7 @@ permalink: /
 author_profile: false
 lang: en
 translation_key: home
-description: "Inyeob La studies cloud microphysics, aerosol–cloud interactions, and Lagrangian particle-based cloud modeling at the University of Hyogo."
+description: "Inyeob La studies cloud microphysics, aerosol-cloud interactions, and numerical cloud modeling at the University of Hyogo."
 redirect_from:
   - /about/
   - /about.html
@@ -13,10 +13,10 @@ redirect_from:
 
 <section class="home-hero" aria-labelledby="home-title">
   <div class="home-hero__copy">
-    <p class="eyebrow">Cloud microphysics · LES–SDM</p>
+    <p class="eyebrow">Cloud microphysics · Numerical cloud modeling</p>
     <h1 id="home-title">Inyeob La</h1>
     <p class="home-hero__lead">Cloud microphysics across observation, simulation, and experiment.</p>
-    <p class="home-hero__summary">I investigate how aerosols, turbulence, and entrainment shape cloud particles and cloud structure, combining observational analysis with laboratory and Lagrangian particle-based modeling.</p>
+    <p class="home-hero__summary">I investigate how aerosols, turbulence, and mixing with surrounding air shape cloud particles and cloud structure through observations, laboratory experiments, and numerical models that track representative particles.</p>
     <p class="home-hero__role">
       <strong>Specially Appointed Assistant Professor</strong>
       Graduate School of Information Science, University of Hyogo · <a href="https://s-shima-lab.sakura.ne.jp/en/" target="_blank" rel="noopener noreferrer">Shima Research Group</a>
@@ -40,7 +40,7 @@ redirect_from:
   </div>
   <div>
     <p class="prose-large">My work connects the microphysical life of cloud particles to the larger-scale structure and evolution of clouds.</p>
-    <p class="prose-copy">At the University of Hyogo, I work with Prof. Shin-ichiro Shima on numerical and observational studies of cloud microphysical processes. My research focuses on the roles of aerosols, turbulence, entrainment, and mixing in droplet growth, precipitation, and cloud optical properties.</p>
+    <p class="prose-copy">At the University of Hyogo, I work with <a href="https://s-shima-lab.sakura.ne.jp/en/" target="_blank" rel="noopener noreferrer">Prof. Shin-ichiro Shima</a> on numerical and observational studies of cloud microphysical processes. My research focuses on how aerosols, turbulence, and mixing between clouds and surrounding air affect droplet growth, precipitation, and cloud optical properties.</p>
   </div>
 </section>
 
@@ -53,12 +53,12 @@ redirect_from:
     <article class="research-brief">
       <span class="research-brief__index">01</span>
       <h3>Marine stratocumulus</h3>
-      <p>Observational analysis of entrainment, mixing, and vertical variations in cloud microphysical properties.</p>
+      <p>Observational analysis of how surrounding air mixes into clouds and changes cloud particles from top to bottom.</p>
     </article>
     <article class="research-brief">
       <span class="research-brief__index">02</span>
-      <h3>Lagrangian cloud modeling</h3>
-      <p>Large-eddy simulation with the super-droplet method to resolve aerosol activation, particle growth, and microphysical variability.</p>
+      <h3>Particle-based cloud modeling</h3>
+      <p>High-resolution numerical models track representative aerosol and cloud particles to explain droplet formation, growth, and variability.</p>
     </article>
     <article class="research-brief">
       <span class="research-brief__index">03</span>
@@ -86,14 +86,13 @@ redirect_from:
 <section class="content-section" aria-labelledby="record-heading">
   <div class="content-section__label">
     <p class="eyebrow">Output</p>
-    <h2 id="record-heading">Publication record</h2>
+    <h2 id="record-heading">Recent first-author papers</h2>
   </div>
-  <div class="record-panel">
-    <h2>Articles and scholarly work</h2>
-    <p>For the current publication list and citation record, visit my Google Scholar profile.</p>
+  <div>
+    {% include selected-publications.html lang="en" %}
     <div class="page-actions">
-      <a class="button-link" href="https://scholar.google.com/citations?user=bovpp6UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Open Google Scholar</a>
-      <a class="button-link button-link--secondary" href="{{ '/cv/' | relative_url }}">View CV</a>
+      <a class="button-link" href="{{ '/publications/' | relative_url }}">View selected papers</a>
+      <a class="button-link button-link--secondary" href="https://scholar.google.com/citations?user=bovpp6UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
     </div>
   </div>
 </section>

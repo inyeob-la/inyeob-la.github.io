@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Inyeob La"
 title_separator          : "-"
 name                     : &name "Inyeob La"
-description              : &description "Academic profile of Inyeob La, researching cloud microphysics, aerosol–cloud interactions, and Lagrangian particle-based cloud modeling."
+description              : &description "Academic profile of Inyeob La, researching cloud microphysics, aerosol-cloud interactions, and numerical cloud modeling."
 url                      : https://iyna481.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "iyna481/iyna481.github.io"
@@ -143,7 +143,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : "/images/og-card.jpg"
-og_description           : "Inyeob La — Cloud Microphysics · LES–SDM"
+og_description           : "Inyeob La — Cloud Microphysics · Numerical Cloud Modeling"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

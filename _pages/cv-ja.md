@@ -28,5 +28,5 @@ description: "Inyeob Laの職歴、学歴、研究分野。"
 
 <section class="content-section" aria-labelledby="expertise-heading">
   <div class="content-section__label"><p class="eyebrow">専門</p><h2 id="expertise-heading">研究分野</h2></div>
-  <div><p class="prose-copy">雲微物理過程、粒子ベースの大気モデリング、実験室研究、観測解析に取り組んでいます。</p><ul class="keyword-list"><li>雲微物理</li><li>エアロゾル–雲相互作用</li><li>エントレインメント &amp; 混合</li><li>雲チャンバー</li><li>LES–SDM</li><li>海洋層積雲</li></ul></div>
+  <div><p class="prose-copy">雲微物理過程、粒子ベースの大気モデリング、実験室研究、観測解析に取り組んでいます。</p><ul class="keyword-list"><li>雲微物理</li><li>エアロゾル–雲相互作用</li><li>周囲の空気と雲の混合</li><li>雲チャンバー</li><li>粒子ベースの雲数値モデル</li><li>海洋層積雲</li></ul></div>
 </section>

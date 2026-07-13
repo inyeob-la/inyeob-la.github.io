@@ -28,5 +28,5 @@ description: "Inyeob La의 경력, 학력, 연구 분야."
 
 <section class="content-section" aria-labelledby="expertise-heading">
   <div class="content-section__label"><p class="eyebrow">전문 분야</p><h2 id="expertise-heading">연구 분야</h2></div>
-  <div><p class="prose-copy">구름 미세물리 과정, 입자 기반 대기 모델링, 실험실 연구, 관측 자료 분석을 아우릅니다.</p><ul class="keyword-list"><li>구름 미세물리</li><li>에어로졸–구름 상호작용</li><li>유입 &amp; 혼합</li><li>구름 챔버</li><li>LES–SDM</li><li>해양 층적운</li></ul></div>
+  <div><p class="prose-copy">구름 미세물리 과정, 입자 기반 대기 모델링, 실험실 연구, 관측 자료 분석을 아우릅니다.</p><ul class="keyword-list"><li>구름 미세물리</li><li>에어로졸–구름 상호작용</li><li>주변 공기와 구름의 혼합</li><li>구름 챔버</li><li>입자 기반 구름 수치모델</li><li>해양 층적운</li></ul></div>
 </section>

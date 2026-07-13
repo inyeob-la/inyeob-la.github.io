@@ -5,15 +5,15 @@ permalink: /ja/
 author_profile: false
 lang: ja
 translation_key: home
-description: "兵庫県立大学で雲微物理、エアロゾル–雲相互作用、LES–SDMを研究するInyeob Laの研究者ウェブサイトです。"
+description: "兵庫県立大学で雲微物理、エアロゾル-雲相互作用、数値雲モデリングを研究するInyeob Laの研究者ウェブサイトです。"
 ---
 
 <section class="home-hero" aria-labelledby="home-title">
   <div class="home-hero__copy">
-    <p class="eyebrow">雲微物理 · LES–SDM</p>
+    <p class="eyebrow">雲微物理 · 数値雲モデリング</p>
     <h1 id="home-title">Inyeob La</h1>
     <p class="home-hero__lead">観測・数値モデル・実験をつなぐ雲微物理研究。</p>
-    <p class="home-hero__summary">エアロゾル、乱流、エントレインメントが雲粒子と雲構造に及ぼす影響を、観測解析、実験室環境、ラグランジュ粒子ベースのモデリングを組み合わせて研究しています。</p>
+    <p class="home-hero__summary">エアロゾル、乱流、周囲の空気との混合が雲粒子と雲構造に及ぼす影響を、観測解析、実験室実験、個々の粒子を追跡する数値モデルで研究しています。</p>
     <p class="home-hero__role">
       <strong>特任助教</strong>
       兵庫県立大学大学院情報科学研究科 · <a href="https://s-shima-lab.sakura.ne.jp/ja/" target="_blank" rel="noopener noreferrer">島研究室</a>
@@ -34,15 +34,15 @@ description: "兵庫県立大学で雲微物理、エアロゾル–雲相互作
   <div class="content-section__label"><p class="eyebrow">プロフィール</p><h2 id="about-heading">紹介</h2></div>
   <div>
     <p class="prose-large">雲粒子の微物理的な変化が、より大きなスケールの雲構造と発達にどう結びつくのかを研究しています。</p>
-    <p class="prose-copy">兵庫県立大学で島伸一郎教授とともに、雲微物理過程の数値・観測研究に取り組んでいます。エアロゾル、乱流、エントレインメント、混合が雲粒成長、降水、雲の光学特性に及ぼす影響に注目しています。</p>
+    <p class="prose-copy">兵庫県立大学で<a href="https://s-shima-lab.sakura.ne.jp/ja/" target="_blank" rel="noopener noreferrer">島伸一郎教授</a>とともに、雲微物理過程の数値・観測研究に取り組んでいます。エアロゾル、乱流、雲と周囲の空気の混合が、雲粒成長、降水、雲の光学特性に及ぼす影響に注目しています。</p>
   </div>
 </section>
 
 <section class="content-section" aria-labelledby="directions-heading">
   <div class="content-section__label"><p class="eyebrow">研究</p><h2 id="directions-heading">中核テーマ</h2></div>
   <div class="research-list">
-    <article class="research-brief"><span class="research-brief__index">01</span><h3>海洋層積雲</h3><p>雲微物理量のエントレインメント、混合、鉛直変化を観測データから解析します。</p></article>
-    <article class="research-brief"><span class="research-brief__index">02</span><h3>ラグランジュ雲モデリング</h3><p>ラージ・エディ・シミュレーションと超水滴法により、エアロゾル活性化、粒子成長、微物理変動を表現します。</p></article>
+    <article class="research-brief"><span class="research-brief__index">01</span><h3>海洋層積雲</h3><p>周囲の空気が雲に混ざると、雲粒が雲頂から下方へどのように変化するかを観測データから解析します。</p></article>
+    <article class="research-brief"><span class="research-brief__index">02</span><h3>粒子ベースの雲数値モデル</h3><p>高解像度の数値モデルで代表的なエアロゾルと雲粒を追跡し、雲粒の形成、成長、ばらつきを説明します。</p></article>
     <article class="research-brief"><span class="research-brief__index">03</span><h3>実験室雲チャンバー</h3><p>制御された条件でエアロゾル–雲相互作用を調べるため、対流型・膨張型チャンバーを数値的に再現します。</p></article>
   </div>
 </section>
@@ -57,10 +57,9 @@ description: "兵庫県立大学で雲微物理、エアロゾル–雲相互作
 </section>
 
 <section class="content-section" aria-labelledby="record-heading">
-  <div class="content-section__label"><p class="eyebrow">成果</p><h2 id="record-heading">論文記録</h2></div>
-  <div class="record-panel">
-    <h2>論文・研究成果</h2>
-    <p>最新の論文一覧と引用情報はGoogle Scholarプロフィールでご覧いただけます。</p>
-    <div class="page-actions"><a class="button-link" href="https://scholar.google.com/citations?user=bovpp6UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholarを開く</a><a class="button-link button-link--secondary" href="{{ '/ja/cv/' | relative_url }}">CVを見る</a></div>
+  <div class="content-section__label"><p class="eyebrow">成果</p><h2 id="record-heading">最近の筆頭著者論文</h2></div>
+  <div>
+    {% include selected-publications.html lang="ja" %}
+    <div class="page-actions"><a class="button-link" href="{{ '/ja/publications/' | relative_url }}">主要論文を見る</a><a class="button-link button-link--secondary" href="https://scholar.google.com/citations?user=bovpp6UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
   </div>
 </section>

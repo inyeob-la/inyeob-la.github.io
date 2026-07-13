@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: false
 lang: en
 translation_key: research
-description: "Research on cloud microphysics, aerosol–cloud interactions, LES–SDM, marine stratocumulus, and cloud chamber simulations."
+description: "Research on cloud microphysics, aerosol-cloud interactions, particle-based cloud modeling, marine stratocumulus, and cloud chamber simulations."
 ---
 
 <header class="page-intro">
@@ -27,18 +27,18 @@ description: "Research on cloud microphysics, aerosol–cloud interactions, LES�
   </li>
   <li class="topic-item">
     <span class="topic-item__number">02</span>
-    <h2>LES–SDM modeling</h2>
+    <h2>Particle-based cloud modeling</h2>
     <div class="topic-item__copy">
-      <p>Large-eddy simulation with the super-droplet method represents aerosol-dependent droplet activation, condensational growth, ice growth, and cloud microphysical variability in a Lagrangian framework.</p>
-      <p class="topic-item__meta">Methods · large-eddy simulation · super-droplet method</p>
+      <p>High-resolution atmospheric simulations follow representative aerosol, cloud, and ice particles as they form and grow, revealing how particle abundance changes cloud development.</p>
+      <p class="topic-item__meta">Methods · high-resolution atmospheric simulation · particle tracking</p>
     </div>
   </li>
   <li class="topic-item">
     <span class="topic-item__number">03</span>
     <h2>Marine stratocumulus</h2>
     <div class="topic-item__copy">
-      <p>Observational analyses of marine stratocumulus campaigns focus on entrainment, mixing, and vertical variations in cloud microphysical properties.</p>
-      <p class="topic-item__meta">Observations · entrainment · mixing · vertical structure</p>
+      <p>Observational analyses of marine stratocumulus focus on how surrounding air mixes into clouds and changes cloud particles from top to bottom.</p>
+      <p class="topic-item__meta">Observations · air-cloud mixing · vertical structure</p>
     </div>
   </li>
   <li class="topic-item">

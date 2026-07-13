@@ -51,7 +51,7 @@ redirect_from:
   <div>
     <p class="prose-copy">My research spans cloud microphysical processes, particle-based atmospheric modeling, laboratory experiments, and observational analysis.</p>
     <ul class="keyword-list">
-      <li>Cloud microphysics</li><li>Aerosol–cloud interactions</li><li>Entrainment &amp; mixing</li><li>Cloud chambers</li><li>LES–SDM</li><li>Marine stratocumulus</li>
+      <li>Cloud microphysics</li><li>Aerosol–cloud interactions</li><li>Air–cloud mixing</li><li>Cloud chambers</li><li>Particle-based cloud modeling</li><li>Marine stratocumulus</li>
     </ul>
   </div>
 </section>

@@ -1,14 +1,23 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% case current_lang %}
-  {% when "ko" %}{% assign affiliation = "효고현립대학교 · 시마 연구실" %}
-  {% when "ja" %}{% assign affiliation = "兵庫県立大学 · 島研究室" %}
-  {% else %}{% assign affiliation = "University of Hyogo · Shima Research Group" %}
+  {% when "ko" %}
+    {% assign university = "효고현립대학교" %}
+    {% assign group_name = "시마 연구실" %}
+    {% assign group_url = "https://s-shima-lab.sakura.ne.jp/en/" %}
+  {% when "ja" %}
+    {% assign university = "兵庫県立大学" %}
+    {% assign group_name = "島研究室" %}
+    {% assign group_url = "https://s-shima-lab.sakura.ne.jp/ja/" %}
+  {% else %}
+    {% assign university = "University of Hyogo" %}
+    {% assign group_name = "Shima Research Group" %}
+    {% assign group_url = "https://s-shima-lab.sakura.ne.jp/en/" %}
 {% endcase %}
 
 <div class="site-footer__inner">
   <div>
     <strong>Inyeob La</strong>
-    <span>{{ affiliation }}</span>
+    <span>{{ university }} · <a class="site-footer__group" href="{{ group_url }}" target="_blank" rel="noopener noreferrer">{{ group_name }} ↗</a></span>
   </div>
   <div class="site-footer__links">
     <a href="mailto:{{ site.author.email }}">Email</a>
