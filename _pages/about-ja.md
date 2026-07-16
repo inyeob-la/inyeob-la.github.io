@@ -35,6 +35,7 @@ description: "兵庫県立大学で雲微物理、エアロゾル-雲相互作�
   <div>
     <p class="prose-large">雲粒子の微物理的な変化が、より大きなスケールの雲構造と発達にどう結びつくのかを研究しています。</p>
     <p class="prose-copy">兵庫県立大学で<a href="https://s-shima-lab.sakura.ne.jp/ja/" target="_blank" rel="noopener noreferrer">島伸一郎教授</a>とともに、雲微物理過程の数値・観測研究に取り組んでいます。エアロゾル、乱流、雲と周囲の空気の混合が、雲粒成長、降水、雲の光学特性に及ぼす影響に注目しています。</p>
+    {% include research-network.html %}
   </div>
 </section>
 

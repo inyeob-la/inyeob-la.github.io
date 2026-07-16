@@ -1,16 +1,25 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign translations = site.pages | where: "translation_key", page.translation_key %}
-<nav class="language-switcher {{ include.class }}" aria-label="Language">
-  {% assign language_codes = "en,ko,ja" | split: "," %}
+{% case current_lang %}
+  {% when "ko" %}{% assign language_label = "언어" %}
+  {% when "ja" %}{% assign language_label = "言語" %}
+  {% when "ar" %}{% assign language_label = "اللغة" %}
+  {% when "zh" %}{% assign language_label = "语言" %}
+  {% else %}{% assign language_label = "Language" %}
+{% endcase %}
+<nav class="language-switcher {{ include.class }}" aria-label="{{ language_label }}" dir="ltr">
+  {% assign language_codes = "en,ko,ja,ar,zh" | split: "," %}
   {% for code in language_codes %}
     {% assign translation = translations | where: "lang", code | first %}
     {% if translation %}
       {% case code %}
         {% when "ko" %}{% assign language_name = "한국어" %}
         {% when "ja" %}{% assign language_name = "日本語" %}
+        {% when "ar" %}{% assign language_name = "العربية" %}
+        {% when "zh" %}{% assign language_name = "中文" %}
         {% else %}{% assign language_name = "EN" %}
       {% endcase %}
-      <a href="{{ translation.url | relative_url }}" lang="{{ code }}"{% if current_lang == code %} aria-current="page"{% endif %}>{{ language_name }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
+      <a href="{{ translation.url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if code == "ar" %} dir="rtl"{% endif %}{% if current_lang == code %} aria-current="page"{% endif %}>{{ language_name }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
     {% endif %}
   {% endfor %}
 </nav>

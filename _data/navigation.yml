@@ -39,3 +39,31 @@ ja:
   - key: contact
     title: "連絡先"
     url: /ja/contact/
+
+ar:
+  - key: research
+    title: "الأبحاث"
+    url: /ar/research/
+  - key: publications
+    title: "المنشورات"
+    url: /ar/publications/
+  - key: cv
+    title: "السيرة الذاتية"
+    url: /ar/cv/
+  - key: contact
+    title: "التواصل"
+    url: /ar/contact/
+
+zh:
+  - key: research
+    title: "研究"
+    url: /zh/research/
+  - key: publications
+    title: "论文"
+    url: /zh/publications/
+  - key: cv
+    title: "简历"
+    url: /zh/cv/
+  - key: contact
+    title: "联系"
+    url: /zh/contact/

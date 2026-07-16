@@ -3,15 +3,16 @@ layout: compress
 ---
 
 {% include base_path %}
+{% assign document_lang = page.lang | default: site.locale %}
 
 <!doctype html>
-<html lang="{{ page.lang | default: site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+<html lang="{{ document_lang }}"{% if document_lang == "ar" %} dir="rtl"{% else %} dir="ltr"{% endif %} class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body class="lang-{{ page.lang | default: 'en' }}">
+  <body class="lang-{{ document_lang }}">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

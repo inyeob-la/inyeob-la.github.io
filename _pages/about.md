@@ -41,6 +41,7 @@ redirect_from:
   <div>
     <p class="prose-large">My work connects the microphysical life of cloud particles to the larger-scale structure and evolution of clouds.</p>
     <p class="prose-copy">At the University of Hyogo, I work with <a href="https://s-shima-lab.sakura.ne.jp/en/" target="_blank" rel="noopener noreferrer">Prof. Shin-ichiro Shima</a> on numerical and observational studies of cloud microphysical processes. My research focuses on how aerosols, turbulence, and mixing between clouds and surrounding air affect droplet growth, precipitation, and cloud optical properties.</p>
+    {% include research-network.html %}
   </div>
 </section>
 

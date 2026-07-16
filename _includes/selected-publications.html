@@ -6,6 +6,12 @@
   {% when "ja" %}
     {% assign first_author_label = "筆頭著者" %}
     {% assign open_label = "論文を開く" %}
+  {% when "ar" %}
+    {% assign first_author_label = "المؤلف الأول" %}
+    {% assign open_label = "فتح البحث" %}
+  {% when "zh" %}
+    {% assign first_author_label = "第一作者" %}
+    {% assign open_label = "打开论文" %}
   {% else %}
     {% assign first_author_label = "First author" %}
     {% assign open_label = "Open paper" %}
@@ -20,18 +26,18 @@
         <span class="publication-item__badge">{{ first_author_label }}</span>
       </div>
       <div class="publication-item__body">
-        <p class="publication-item__journal">{{ paper.journal }} · {{ paper.citation }}</p>
-        <h3 class="publication-item__title">
+        <p class="publication-item__journal" lang="en" dir="ltr">{{ paper.journal }} · {{ paper.citation }}</p>
+        <h3 class="publication-item__title" lang="en" dir="ltr">
           <a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">
             {{ paper.title }}<span aria-hidden="true"> ↗</span>
           </a>
         </h3>
-        <p class="publication-item__authors"><strong>{{ paper.first_author }}</strong>{{ paper.coauthors }}</p>
+        <p class="publication-item__authors" lang="en" dir="ltr"><strong>{{ paper.first_author }}</strong>{{ paper.coauthors }}</p>
         <p class="publication-item__summary">{{ localized_summary }}</p>
       </div>
       <a class="publication-item__doi" href="{{ paper.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ open_label }}: {{ paper.title }}">
         <span>DOI</span>
-        {{ paper.doi }}
+        <bdi>{{ paper.doi }}</bdi>
       </a>
     </article>
   {% endfor %}

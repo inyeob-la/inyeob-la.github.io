@@ -113,16 +113,37 @@
 <!-- end SEO -->
 
 <!-- Open Graph protocol data (https://ogp.me/), used by social media -->
-<meta property="og:locale" content="{{ site.locale | default: "en" }}">
+{% assign page_language = page.lang | default: "en" %}
+{% case page_language %}
+  {% when "ko" %}{% assign og_locale = "ko_KR" %}
+  {% when "ja" %}{% assign og_locale = "ja_JP" %}
+  {% when "ar" %}{% assign og_locale = "ar_IQ" %}
+  {% when "zh" %}{% assign og_locale = "zh_CN" %}
+  {% else %}{% assign og_locale = "en_US" %}
+{% endcase %}
+<meta property="og:locale" content="{{ og_locale }}">
+{% if page.translation_key %}
+  {% assign og_translations = site.pages | where: "translation_key", page.translation_key %}
+  {% for translation in og_translations %}
+    {% unless translation.lang == page_language %}
+      {% case translation.lang %}
+        {% when "ko" %}{% assign alternate_locale = "ko_KR" %}
+        {% when "ja" %}{% assign alternate_locale = "ja_JP" %}
+        {% when "ar" %}{% assign alternate_locale = "ar_IQ" %}
+        {% when "zh" %}{% assign alternate_locale = "zh_CN" %}
+        {% else %}{% assign alternate_locale = "en_US" %}
+      {% endcase %}
+      <meta property="og:locale:alternate" content="{{ alternate_locale }}">
+    {% endunless %}
+  {% endfor %}
+{% endif %}
 <meta property="og:site_name" content="{{ site.title }}"> 
 <meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
 {% if page.date %}
   <meta property="og:type" content="article">
 {% endif %}
-{% if page.excerpt %}
+{% if seo_description %}
   <meta property="og:description" name="description" content="{{ seo_description }}">
-{% elsif site.og_description %}
-  <meta property="og:description" name="description" content="{{ site.og_description }}">
 {% endif %}
 {% if seo_url %}
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">

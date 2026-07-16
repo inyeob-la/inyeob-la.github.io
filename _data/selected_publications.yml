@@ -10,6 +10,8 @@
     en: "Computer simulations of a laboratory cloud chamber show how aerosol abundance and vertical air motion shape the height-by-height distribution of cloud droplets."
     ko: "실험실 구름 챔버를 재현한 수치실험으로 에어로졸 양과 상승 기류가 높이에 따른 구름방울 분포를 어떻게 바꾸는지 분석했습니다."
     ja: "実験室の雲チャンバーを再現した数値実験から、エアロゾル量と上昇流が高度ごとの雲粒分布をどう変えるかを調べました。"
+    ar: "تُظهر محاكاة حاسوبية لحجرة سحب مخبرية كيف تؤثر وفرة الهباء الجوي وحركة الهواء الرأسية في توزيع قطرات السحب على مختلف الارتفاعات."
+    zh: "实验室云室的数值模拟表明，气溶胶数量和垂直气流如何影响云滴随高度的分布。"
 
 - year: "2025"
   journal: "Journal of Geophysical Research: Atmospheres"
@@ -23,6 +25,8 @@
     en: "Helicopter observations reveal when mixing at marine cloud tops drives diluted air downward and contributes to cloud thinning."
     ko: "헬리콥터 관측을 이용해 해양 구름 꼭대기의 혼합이 희석된 공기를 아래로 이동시키고 구름을 얇게 만드는 조건을 밝혔습니다."
     ja: "ヘリコプター観測から、海洋雲頂の混合が希釈された空気を下降させ、雲を薄くする条件を示しました。"
+    ar: "تكشف الرصدات باستخدام المروحية الظروف التي يؤدي فيها الاختلاط عند قمم السحب البحرية إلى دفع الهواء المختلط قليل الرطوبة نحو الأسفل والإسهام في ترقق السحب."
+    zh: "直升机观测揭示了海洋云顶混合在何种条件下会将稀释后的云内空气向下输送，从而使云层变薄。"
 
 - year: "2024"
   journal: "Quarterly Journal of the Royal Meteorological Society"
@@ -36,3 +40,5 @@
     en: "Aircraft observations show that the depth of the transition layer above marine clouds controls how droplets and mixed air vary below the cloud top."
     ko: "항공기 관측을 통해 해양 구름 위 전이층의 두께가 구름 꼭대기 아래의 공기 혼합과 구름방울 변화를 좌우한다는 점을 보였습니다."
     ja: "航空機観測から、海洋雲上部の遷移層の厚さが、雲頂下の空気混合と雲粒の変化を左右することを示しました。"
+    ar: "تُظهر رصدات الطائرات أن سُمك الطبقة الانتقالية فوق السحب البحرية يتحكم في كيفية تغيّر القطرات والهواء المختلط أسفل قمة السحابة."
+    zh: "飞机观测表明，海洋云上方过渡层的厚度会影响云顶下方云滴和混合空气的垂直变化。"

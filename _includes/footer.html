@@ -4,23 +4,36 @@
     {% assign university = "효고현립대학교" %}
     {% assign group_name = "시마 연구실" %}
     {% assign group_url = "https://s-shima-lab.sakura.ne.jp/en/" %}
+    {% assign email_label = "이메일" %}
   {% when "ja" %}
     {% assign university = "兵庫県立大学" %}
     {% assign group_name = "島研究室" %}
     {% assign group_url = "https://s-shima-lab.sakura.ne.jp/ja/" %}
+    {% assign email_label = "メール" %}
+  {% when "ar" %}
+    {% assign university = "جامعة هيوغو" %}
+    {% assign group_name = "مجموعة شيما البحثية" %}
+    {% assign group_url = "https://s-shima-lab.sakura.ne.jp/en/" %}
+    {% assign email_label = "البريد الإلكتروني" %}
+  {% when "zh" %}
+    {% assign university = "兵库县立大学" %}
+    {% assign group_name = "Shima 研究组" %}
+    {% assign group_url = "https://s-shima-lab.sakura.ne.jp/en/" %}
+    {% assign email_label = "电子邮箱" %}
   {% else %}
     {% assign university = "University of Hyogo" %}
     {% assign group_name = "Shima Research Group" %}
     {% assign group_url = "https://s-shima-lab.sakura.ne.jp/en/" %}
+    {% assign email_label = "Email" %}
 {% endcase %}
 
 <div class="site-footer__inner">
   <div>
-    <strong>Inyeob La</strong>
+    <strong><bdi>Inyeob La</bdi></strong>
     <span>{{ university }} · <a class="site-footer__group" href="{{ group_url }}" target="_blank" rel="noopener noreferrer">{{ group_name }} ↗</a></span>
   </div>
   <div class="site-footer__links">
-    <a href="mailto:{{ site.author.email }}">Email</a>
+    <a href="mailto:{{ site.author.email }}">{{ email_label }}</a>
     <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
   </div>
   <p>&copy; {{ site.time | date: '%Y' }} Inyeob La</p>

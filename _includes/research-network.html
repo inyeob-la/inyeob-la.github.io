@@ -1,0 +1,47 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% case current_lang %}
+  {% when "ko" %}
+    {% assign network_label = "연구진" %}
+    {% assign lead_label = "연구그룹 책임자" %}
+    {% assign colleagues_label = "동료 연구자" %}
+    {% assign professor_prefix = "교수" %}
+    {% assign doctor_prefix = "박사" %}
+  {% when "ja" %}
+    {% assign network_label = "研究チーム" %}
+    {% assign lead_label = "研究グループ代表" %}
+    {% assign colleagues_label = "同僚研究者" %}
+    {% assign professor_prefix = "教授" %}
+    {% assign doctor_prefix = "博士" %}
+  {% when "ar" %}
+    {% assign network_label = "الشبكة البحثية" %}
+    {% assign lead_label = "رئيس المجموعة البحثية" %}
+    {% assign colleagues_label = "الزملاء الباحثون" %}
+    {% assign professor_prefix = "البروفيسور" %}
+    {% assign doctor_prefix = "الدكتور" %}
+  {% when "zh" %}
+    {% assign network_label = "研究团队" %}
+    {% assign lead_label = "研究组负责人" %}
+    {% assign colleagues_label = "研究同事" %}
+    {% assign professor_prefix = "教授" %}
+    {% assign doctor_prefix = "博士" %}
+  {% else %}
+    {% assign network_label = "Research team" %}
+    {% assign lead_label = "Research group lead" %}
+    {% assign colleagues_label = "Research colleagues" %}
+    {% assign professor_prefix = "Prof." %}
+    {% assign doctor_prefix = "Dr." %}
+{% endcase %}
+
+<div class="research-network" aria-label="{{ network_label }}">
+  <div class="research-network__row">
+    <span class="research-network__role">{{ lead_label }}</span>
+    <a href="https://www-cv01.ufinity.jp/u_hyogo/cvclients/researchers/shinichiro_shima?lang=en" target="_blank" rel="noopener noreferrer"><span>{{ professor_prefix }}</span> <bdi>Shin-ichiro Shima</bdi><span aria-hidden="true"> ↗</span></a>
+  </div>
+  <div class="research-network__row">
+    <span class="research-network__role">{{ colleagues_label }}</span>
+    <span class="research-network__people">
+      <a href="https://imanhal.github.io/" target="_blank" rel="noopener noreferrer"><span>{{ doctor_prefix }}</span> <bdi>Manhal Alhilali</bdi><span aria-hidden="true"> ↗</span></a>
+      <a href="https://s-shima-lab.sakura.ne.jp/en/members" target="_blank" rel="noopener noreferrer"><span>{{ doctor_prefix }}</span> <bdi>Chongzhi Yin</bdi><span aria-hidden="true"> ↗</span></a>
+    </span>
+  </div>
+</div>

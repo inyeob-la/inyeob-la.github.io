@@ -35,6 +35,7 @@ description: "효고현립대학교에서 구름 미세물리, 에어로졸-구�
   <div>
     <p class="prose-large">구름 입자의 미세물리적 변화가 더 큰 규모의 구름 구조와 발달에 어떻게 연결되는지 연구합니다.</p>
     <p class="prose-copy">효고현립대학교에서 <a href="https://s-shima-lab.sakura.ne.jp/en/" target="_blank" rel="noopener noreferrer">Shin-ichiro Shima 교수</a>와 함께 구름 미세물리 과정의 수치·관측 연구를 수행하고 있습니다. 에어로졸, 난류, 주변 공기와 구름의 혼합이 구름방울 성장, 강수, 구름의 광학특성에 미치는 영향에 주목합니다.</p>
+    {% include research-network.html %}
   </div>
 </section>
 
