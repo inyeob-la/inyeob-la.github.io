@@ -13,9 +13,9 @@ title                    : "Inyeob La"
 title_separator          : "-"
 name                     : &name "Inyeob La"
 description              : &description "Academic profile of Inyeob La, researching cloud microphysics, aerosol-cloud interactions, and numerical cloud modeling."
-url                      : https://iyna481.github.io
+url                      : https://inyeob-la.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "iyna481/iyna481.github.io"
+repository               : "inyeob-la/inyeob-la.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
