@@ -15,7 +15,9 @@
     {% assign holo_loading = "Sketchfab 3차원 뷰어 불러오는 중" %}
     {% assign holo_hint = "마우스로 회전 · 스크롤 또는 손가락으로 확대" %}
     {% assign holo_external = "Sketchfab에서 열기" %}
-    {% assign holo_paper = "2022년 논문 보기" %}
+    {% assign holo_paper_label = "이 3차원 자료를 분석한 논문" %}
+    {% assign holo_paper_context = "두 모델은 이 제1저자 연구에서 분석한 HOLODEC 관측 사례를 재구성한 것입니다. 논문의 핵심인 유입·혼합에 따른 센티미터 규모 구름방울 군집 차이를 직접 비교할 수 있습니다." %}
+    {% assign holo_paper = "HOLODEC 논문 읽기" %}
     {% assign holo_data = "HOLODEC 자료 보기" %}
     {% assign holo_privacy = "모델을 선택한 뒤 버튼을 눌러야 Sketchfab 3차원 뷰어가 연결됩니다." %}
     {% assign holo_credit = "3차원 모델: Inyeob La · 원자료: Shaw (2017), NCAR/EOL · CC BY 4.0" %}
@@ -34,7 +36,9 @@
     {% assign holo_loading = "Sketchfab 三次元ビューアを読み込み中" %}
     {% assign holo_hint = "ドラッグで回転 · スクロールまたはピンチで拡大" %}
     {% assign holo_external = "Sketchfab で開く" %}
-    {% assign holo_paper = "2022年の論文を開く" %}
+    {% assign holo_paper_label = "この三次元データを解析した論文" %}
+    {% assign holo_paper_context = "二つのモデルは、この筆頭著者論文で解析した HOLODEC 観測事例を再構成したものです。エントレインメントと混合に伴うセンチメートルスケールの雲粒クラスタリングという論文の中心的な比較を直接確認できます。" %}
+    {% assign holo_paper = "HOLODEC 論文を読む" %}
     {% assign holo_data = "HOLODEC データを見る" %}
     {% assign holo_privacy = "モデルを選び、ボタンを押した後にのみ Sketchfab の三次元ビューアへ接続します。" %}
     {% assign holo_credit = "三次元モデル: Inyeob La · 元データ: Shaw (2017), NCAR/EOL · CC BY 4.0" %}
@@ -53,7 +57,9 @@
     {% assign holo_loading = "جارٍ تحميل عارض Sketchfab الثلاثي الأبعاد" %}
     {% assign holo_hint = "اسحب للتدوير · مرّر أو قرّب بإصبعين للتكبير" %}
     {% assign holo_external = "الفتح في Sketchfab" %}
-    {% assign holo_paper = "فتح بحث عام 2022" %}
+    {% assign holo_paper_label = "البحث الذي حلّل هذه البيانات الثلاثية الأبعاد" %}
+    {% assign holo_paper_context = "يعيد النموذجان بناء حالتي رصد بواسطة HOLODEC جرى تحليلهما في هذا البحث بوصفه بحث المؤلف الأول. ويمكن من خلالهما مقارنة تجمّع القطرات على مقياس السنتيمتر نتيجة دخول الهواء المحيط واختلاطه بالسحابة." %}
+    {% assign holo_paper = "قراءة بحث HOLODEC" %}
     {% assign holo_data = "عرض بيانات HOLODEC" %}
     {% assign holo_privacy = "لا يتصل الموقع بعارض Sketchfab الثلاثي الأبعاد إلا بعد اختيار النموذج والضغط على زر التحميل." %}
     {% assign holo_credit = "النماذج الثلاثية الأبعاد: Inyeob La · البيانات الأصلية: Shaw (2017)، NCAR/EOL · CC BY 4.0" %}
@@ -72,7 +78,9 @@
     {% assign holo_loading = "正在加载 Sketchfab 三维查看器" %}
     {% assign holo_hint = "拖动旋转 · 滚动或双指缩放" %}
     {% assign holo_external = "在 Sketchfab 中打开" %}
-    {% assign holo_paper = "查看 2022 年论文" %}
+    {% assign holo_paper_label = "分析该三维数据的论文" %}
+    {% assign holo_paper_context = "这两个模型重建了该第一作者论文所分析的 HOLODEC 观测样本，可直接比较卷入与混合造成的厘米尺度云滴聚集差异，这是论文的核心内容。" %}
+    {% assign holo_paper = "阅读 HOLODEC 论文" %}
     {% assign holo_data = "查看 HOLODEC 数据" %}
     {% assign holo_privacy = "只有在选择模型并点击加载按钮后，页面才会连接 Sketchfab 三维查看器。" %}
     {% assign holo_credit = "三维模型：Inyeob La · 原始数据：Shaw (2017)，NCAR/EOL · CC BY 4.0" %}
@@ -91,7 +99,9 @@
     {% assign holo_loading = "Loading the Sketchfab 3D viewer" %}
     {% assign holo_hint = "Drag to rotate · Scroll or pinch to zoom" %}
     {% assign holo_external = "Open on Sketchfab" %}
-    {% assign holo_paper = "Read the 2022 paper" %}
+    {% assign holo_paper_label = "Publication behind these three-dimensional data" %}
+    {% assign holo_paper_context = "The two models reconstruct HOLODEC samples analyzed in this first-author study. They make the paper's central comparison—centimeter-scale droplet clustering under entrainment and mixing—directly explorable." %}
+    {% assign holo_paper = "Read the HOLODEC paper" %}
     {% assign holo_data = "View HOLODEC data" %}
     {% assign holo_privacy = "The Sketchfab 3D viewer connects only after you select a model and press the load button." %}
     {% assign holo_credit = "3D models: Inyeob La · Source data: Shaw (2017), NCAR/EOL · CC BY 4.0" %}
@@ -146,8 +156,16 @@
       <p class="holodec-explorer__hint">{{ holo_hint }}</p>
     </div>
 
-    <div class="holodec-explorer__actions">
+    <aside class="research-paper-card holodec-explorer__paper" aria-label="{{ holo_paper_label }}">
+      <p class="research-paper-card__label">{{ holo_paper_label }}</p>
+      <h4>Influence of Entrainment on Centimeter-Scale Cloud Microphysics in Marine Stratocumulus Clouds Observed during CSET</h4>
+      <p class="research-paper-card__authors"><strong>Inyeob La</strong>, Seong Soo Yum, Jae Min Yeom, and Raymond A. Shaw</p>
+      <p class="research-paper-card__citation">Journal of the Atmospheric Sciences · 79 · 2935–2948 · 2022</p>
+      <p class="research-paper-card__context">{{ holo_paper_context }}</p>
       <a class="button-link" href="https://doi.org/10.1175/JAS-D-22-0005.1" target="_blank" rel="noopener noreferrer">{{ holo_paper }}<span aria-hidden="true"> ↗</span></a>
+    </aside>
+
+    <div class="holodec-explorer__actions">
       <a class="button-link button-link--secondary" href="https://data.eol.ucar.edu/dataset/487.027" target="_blank" rel="noopener noreferrer">{{ holo_data }}<span aria-hidden="true"> ↗</span></a>
       <a class="holodec-explorer__external" data-holodec-external href="https://sketchfab.com/3d-models/non-uniformly-distributed-hologram-6ecbe759a50045789d20e031678bf42e" target="_blank" rel="noopener noreferrer">{{ holo_external }}<span aria-hidden="true"> ↗</span></a>
     </div>
