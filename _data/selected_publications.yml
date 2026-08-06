@@ -6,6 +6,7 @@
   coauthors: ", Wojciech W. Grabowski, Yongjoon Kim, Sanggyeom Kim, and Seong Soo Yum"
   doi: "10.5194/acp-26-5213-2026"
   url: "https://doi.org/10.5194/acp-26-5213-2026"
+  video: true
   summary:
     en: "Computer simulations of a laboratory cloud chamber show how aerosol abundance and vertical air motion shape the height-by-height distribution of cloud droplets."
     ko: "실험실 구름 챔버를 재현한 수치실험으로 에어로졸 양과 상승 기류가 높이에 따른 구름방울 분포를 어떻게 바꾸는지 분석했습니다."

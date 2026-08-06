@@ -17,4 +17,8 @@ description: "关于云微物理、气溶胶–云相互作用、基于粒子的
   <li class="topic-item"><span class="topic-item__number">04</span><h2>气溶胶–云相互作用</h2><div class="topic-item__copy"><p>我研究气溶胶的数量、组成和湍流输送如何改变云结构、降水过程和云的光学特性。</p><p class="topic-item__meta">过程 · 气溶胶 · 湍流 · 降水 · 光学特性</p></div></li>
 </ol>
 
+{% include research-video.html lang="zh" %}
+
+{% include holodec-viewer.html lang="zh" %}
+
 <section class="content-section" aria-labelledby="research-contact-heading"><div class="content-section__label"><p class="eyebrow">合作</p><h2 id="research-contact-heading">研究交流</h2></div><div class="contact-panel"><h2>欢迎就研究问题与合作事宜进行交流。</h2><p>如希望讨论相关的数值模拟、观测或实验室研究，请与我联系。</p><div class="page-actions"><a class="button-link" href="{{ '/zh/contact/' | relative_url }}">联系方式</a></div></div></section>

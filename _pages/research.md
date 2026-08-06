@@ -51,6 +51,10 @@ description: "Research on cloud microphysics, aerosol-cloud interactions, partic
   </li>
 </ol>
 
+{% include research-video.html lang="en" %}
+
+{% include holodec-viewer.html lang="en" %}
+
 <section class="content-section" aria-labelledby="research-contact-heading">
   <div class="content-section__label">
     <p class="eyebrow">Collaboration</p>

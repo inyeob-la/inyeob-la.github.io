@@ -1,0 +1,158 @@
+{% assign holodec_lang = include.lang | default: page.lang | default: "en" %}
+{% case holodec_lang %}
+  {% when "ko" %}
+    {% assign holo_eyebrow = "인터랙티브 관측" %}
+    {% assign holo_heading = "구름방울 분포를 3차원으로 살펴보기" %}
+    {% assign holo_intro = "구름 홀로그래픽 관측기(Holographic Detector for Clouds, HOLODEC)가 CSET 연구비행에서 기록한 자료는 작은 측정 부피 안에 있는 개별 구름방울의 위치와 크기를 보여줍니다. 공간적으로 군집된 사례와 더 균일한 사례를 직접 회전하며 비교할 수 있습니다." %}
+    {% assign holo_clustered_label = "공간적으로 군집된 분포" %}
+    {% assign holo_clustered_title = "비균일한 구름방울 분포" %}
+    {% assign holo_clustered_desc = "측정 부피 안에서 구름방울이 조밀한 영역과 성긴 영역으로 나뉘어 나타나는 관측 사례입니다." %}
+    {% assign holo_uniform_label = "더 균일한 분포" %}
+    {% assign holo_uniform_title = "더 균일한 구름방울 분포" %}
+    {% assign holo_uniform_desc = "구름방울이 측정 부피 전반에 비교적 고르게 분포한 관측 사례입니다." %}
+    {% assign holo_selector_label = "HOLODEC 3차원 모델 선택" %}
+    {% assign holo_load = "선택한 3차원 모델 불러오기" %}
+    {% assign holo_loading = "Sketchfab 3차원 뷰어 불러오는 중" %}
+    {% assign holo_hint = "마우스로 회전 · 스크롤 또는 손가락으로 확대" %}
+    {% assign holo_external = "Sketchfab에서 열기" %}
+    {% assign holo_paper = "2022년 논문 보기" %}
+    {% assign holo_data = "HOLODEC 자료 보기" %}
+    {% assign holo_privacy = "모델을 선택한 뒤 버튼을 눌러야 Sketchfab 3차원 뷰어가 연결됩니다." %}
+    {% assign holo_credit = "3차원 모델: Inyeob La · 원자료: Shaw (2017), NCAR/EOL · CC BY 4.0" %}
+  {% when "ja" %}
+    {% assign holo_eyebrow = "インタラクティブ観測" %}
+    {% assign holo_heading = "雲粒分布を三次元で見る" %}
+    {% assign holo_intro = "雲ホログラフィック観測装置（Holographic Detector for Clouds, HOLODEC）が CSET 観測飛行で記録したデータは、小さな測定体積内にある個々の雲粒の位置と大きさを示します。空間的に集中した事例と、より一様な事例を回転させながら比較できます。" %}
+    {% assign holo_clustered_label = "空間的に集中した分布" %}
+    {% assign holo_clustered_title = "不均一な雲粒分布" %}
+    {% assign holo_clustered_desc = "測定体積内に雲粒の密な領域と疎な領域が現れる観測事例です。" %}
+    {% assign holo_uniform_label = "より一様な分布" %}
+    {% assign holo_uniform_title = "より一様な雲粒分布" %}
+    {% assign holo_uniform_desc = "雲粒が測定体積全体に比較的均等に分布した観測事例です。" %}
+    {% assign holo_selector_label = "HOLODEC 三次元モデルを選択" %}
+    {% assign holo_load = "選択した三次元モデルを読み込む" %}
+    {% assign holo_loading = "Sketchfab 三次元ビューアを読み込み中" %}
+    {% assign holo_hint = "ドラッグで回転 · スクロールまたはピンチで拡大" %}
+    {% assign holo_external = "Sketchfab で開く" %}
+    {% assign holo_paper = "2022年の論文を開く" %}
+    {% assign holo_data = "HOLODEC データを見る" %}
+    {% assign holo_privacy = "モデルを選び、ボタンを押した後にのみ Sketchfab の三次元ビューアへ接続します。" %}
+    {% assign holo_credit = "三次元モデル: Inyeob La · 元データ: Shaw (2017), NCAR/EOL · CC BY 4.0" %}
+  {% when "ar" %}
+    {% assign holo_eyebrow = "رصد تفاعلي" %}
+    {% assign holo_heading = "استكشاف توزيع قطرات السحب في ثلاثة أبعاد" %}
+    {% assign holo_intro = "تُظهر بيانات جهاز الكشف الهولوغرافي للسحب (Holographic Detector for Clouds, HOLODEC) المسجلة خلال رحلات CSET البحثية مواقع القطرات المنفردة وأحجامها داخل حجم قياس صغير. ويمكن تدوير النموذج لمقارنة حالة متجمعة مكانيًا بحالة أكثر تجانسًا." %}
+    {% assign holo_clustered_label = "توزيع متجمع مكانيًا" %}
+    {% assign holo_clustered_title = "توزيع غير متجانس لقطرات السحب" %}
+    {% assign holo_clustered_desc = "حالة رصدية تظهر فيها مناطق أكثر كثافة وأخرى أقل كثافة من القطرات داخل حجم القياس." %}
+    {% assign holo_uniform_label = "توزيع أكثر تجانسًا" %}
+    {% assign holo_uniform_title = "توزيع أكثر تجانسًا لقطرات السحب" %}
+    {% assign holo_uniform_desc = "حالة رصدية تتوزع فيها القطرات بصورة أكثر انتظامًا في حجم القياس." %}
+    {% assign holo_selector_label = "اختيار نموذج HOLODEC ثلاثي الأبعاد" %}
+    {% assign holo_load = "تحميل النموذج الثلاثي الأبعاد المحدد" %}
+    {% assign holo_loading = "جارٍ تحميل عارض Sketchfab الثلاثي الأبعاد" %}
+    {% assign holo_hint = "اسحب للتدوير · مرّر أو قرّب بإصبعين للتكبير" %}
+    {% assign holo_external = "الفتح في Sketchfab" %}
+    {% assign holo_paper = "فتح بحث عام 2022" %}
+    {% assign holo_data = "عرض بيانات HOLODEC" %}
+    {% assign holo_privacy = "لا يتصل الموقع بعارض Sketchfab الثلاثي الأبعاد إلا بعد اختيار النموذج والضغط على زر التحميل." %}
+    {% assign holo_credit = "النماذج الثلاثية الأبعاد: Inyeob La · البيانات الأصلية: Shaw (2017)، NCAR/EOL · CC BY 4.0" %}
+  {% when "zh" %}
+    {% assign holo_eyebrow = "交互式观测" %}
+    {% assign holo_heading = "三维探索云滴空间分布" %}
+    {% assign holo_intro = "云全息探测仪（Holographic Detector for Clouds, HOLODEC）在 CSET 研究飞行中记录的数据能够给出小型采样体积内单个云滴的位置和大小。您可以旋转模型，对比空间聚集的样本与分布较均匀的样本。" %}
+    {% assign holo_clustered_label = "空间聚集分布" %}
+    {% assign holo_clustered_title = "不均匀的云滴分布" %}
+    {% assign holo_clustered_desc = "该观测样本在测量体积内呈现云滴较密集和较稀疏的区域。" %}
+    {% assign holo_uniform_label = "较均匀分布" %}
+    {% assign holo_uniform_title = "较均匀的云滴分布" %}
+    {% assign holo_uniform_desc = "该观测样本中的云滴在测量体积内分布得相对均匀。" %}
+    {% assign holo_selector_label = "选择 HOLODEC 三维模型" %}
+    {% assign holo_load = "加载所选三维模型" %}
+    {% assign holo_loading = "正在加载 Sketchfab 三维查看器" %}
+    {% assign holo_hint = "拖动旋转 · 滚动或双指缩放" %}
+    {% assign holo_external = "在 Sketchfab 中打开" %}
+    {% assign holo_paper = "查看 2022 年论文" %}
+    {% assign holo_data = "查看 HOLODEC 数据" %}
+    {% assign holo_privacy = "只有在选择模型并点击加载按钮后，页面才会连接 Sketchfab 三维查看器。" %}
+    {% assign holo_credit = "三维模型：Inyeob La · 原始数据：Shaw (2017)，NCAR/EOL · CC BY 4.0" %}
+  {% else %}
+    {% assign holo_eyebrow = "Interactive observation" %}
+    {% assign holo_heading = "Explore cloud droplets in three dimensions" %}
+    {% assign holo_intro = "The Holographic Detector for Clouds (HOLODEC) recorded the position and size of individual droplets within small sample volumes during CSET research flights. Rotate the models to compare a spatially clustered case with a more uniform case." %}
+    {% assign holo_clustered_label = "Spatially clustered distribution" %}
+    {% assign holo_clustered_title = "Non-uniform droplet distribution" %}
+    {% assign holo_clustered_desc = "An observed sample with visibly denser and sparser regions of droplets within the measured volume." %}
+    {% assign holo_uniform_label = "More uniform distribution" %}
+    {% assign holo_uniform_title = "More uniform droplet distribution" %}
+    {% assign holo_uniform_desc = "An observed sample in which droplets are distributed more evenly across the measured volume." %}
+    {% assign holo_selector_label = "Choose a HOLODEC three-dimensional model" %}
+    {% assign holo_load = "Load the selected 3D model" %}
+    {% assign holo_loading = "Loading the Sketchfab 3D viewer" %}
+    {% assign holo_hint = "Drag to rotate · Scroll or pinch to zoom" %}
+    {% assign holo_external = "Open on Sketchfab" %}
+    {% assign holo_paper = "Read the 2022 paper" %}
+    {% assign holo_data = "View HOLODEC data" %}
+    {% assign holo_privacy = "The Sketchfab 3D viewer connects only after you select a model and press the load button." %}
+    {% assign holo_credit = "3D models: Inyeob La · Source data: Shaw (2017), NCAR/EOL · CC BY 4.0" %}
+{% endcase %}
+
+<section class="content-section holodec-section" id="interactive-holodec-observations" aria-labelledby="holodec-heading">
+  <div class="content-section__label">
+    <p class="eyebrow">{{ holo_eyebrow }}</p>
+    <h2 id="holodec-heading">{{ holo_heading }}</h2>
+  </div>
+  <div class="holodec-explorer" data-holodec-viewer data-loading-label="{{ holo_loading }}">
+    <p class="holodec-explorer__intro">{{ holo_intro }}</p>
+
+    <div class="holodec-explorer__switcher" role="group" aria-label="{{ holo_selector_label }}">
+      <button class="holodec-model-option" type="button" aria-pressed="true"
+        data-holodec-model
+        data-model-id="6ecbe759a50045789d20e031678bf42e"
+        data-model-title="{{ holo_clustered_title }}"
+        data-model-description="{{ holo_clustered_desc }}"
+        data-model-poster="{{ '/images/holodec-nonuniform.webp' | relative_url }}"
+        data-model-url="https://sketchfab.com/3d-models/non-uniformly-distributed-hologram-6ecbe759a50045789d20e031678bf42e">
+        <img src="{{ '/images/holodec-nonuniform.webp' | relative_url }}" alt="" width="720" height="405">
+        <span>{{ holo_clustered_label }}</span>
+      </button>
+      <button class="holodec-model-option" type="button" aria-pressed="false"
+        data-holodec-model
+        data-model-id="2103bf646d1840e6a9df51e41793bd7a"
+        data-model-title="{{ holo_uniform_title }}"
+        data-model-description="{{ holo_uniform_desc }}"
+        data-model-poster="{{ '/images/holodec-uniform.webp' | relative_url }}"
+        data-model-url="https://sketchfab.com/3d-models/uniformly-distributed-hologram-2103bf646d1840e6a9df51e41793bd7a">
+        <img src="{{ '/images/holodec-uniform.webp' | relative_url }}" alt="" width="720" height="405">
+        <span>{{ holo_uniform_label }}</span>
+      </button>
+    </div>
+
+    <div class="holodec-explorer__stage" data-holodec-stage>
+      <img data-holodec-poster src="{{ '/images/holodec-nonuniform.webp' | relative_url }}" alt="{{ holo_clustered_title }}" width="720" height="405">
+      <div class="holodec-explorer__load-panel">
+        <button class="holodec-load-button" type="button" data-holodec-load>
+          <span aria-hidden="true">▶</span>
+          {{ holo_load }}
+        </button>
+      </div>
+    </div>
+
+    <div class="holodec-explorer__caption" aria-live="polite">
+      <div>
+        <h3 data-holodec-title>{{ holo_clustered_title }}</h3>
+        <p data-holodec-description>{{ holo_clustered_desc }}</p>
+      </div>
+      <p class="holodec-explorer__hint">{{ holo_hint }}</p>
+    </div>
+
+    <div class="holodec-explorer__actions">
+      <a class="button-link" href="https://doi.org/10.1175/JAS-D-22-0005.1" target="_blank" rel="noopener noreferrer">{{ holo_paper }}<span aria-hidden="true"> ↗</span></a>
+      <a class="button-link button-link--secondary" href="https://data.eol.ucar.edu/dataset/487.027" target="_blank" rel="noopener noreferrer">{{ holo_data }}<span aria-hidden="true"> ↗</span></a>
+      <a class="holodec-explorer__external" data-holodec-external href="https://sketchfab.com/3d-models/non-uniformly-distributed-hologram-6ecbe759a50045789d20e031678bf42e" target="_blank" rel="noopener noreferrer">{{ holo_external }}<span aria-hidden="true"> ↗</span></a>
+    </div>
+
+    <p class="holodec-explorer__privacy">{{ holo_privacy }}</p>
+    <p class="holodec-explorer__credit">{{ holo_credit }} · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">License</a></p>
+  </div>
+</section>

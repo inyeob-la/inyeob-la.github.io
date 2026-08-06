@@ -3,18 +3,28 @@
   {% when "ko" %}
     {% assign first_author_label = "제1저자" %}
     {% assign open_label = "논문 열기" %}
+    {% assign video_label = "챔버 시뮬레이션 보기" %}
+    {% assign research_path = "/ko/research/" %}
   {% when "ja" %}
     {% assign first_author_label = "筆頭著者" %}
     {% assign open_label = "論文を開く" %}
+    {% assign video_label = "チャンバーシミュレーションを見る" %}
+    {% assign research_path = "/ja/research/" %}
   {% when "ar" %}
     {% assign first_author_label = "المؤلف الأول" %}
     {% assign open_label = "فتح البحث" %}
+    {% assign video_label = "مشاهدة محاكاة حجرة السحب" %}
+    {% assign research_path = "/ar/research/" %}
   {% when "zh" %}
     {% assign first_author_label = "第一作者" %}
     {% assign open_label = "打开论文" %}
+    {% assign video_label = "查看云室模拟" %}
+    {% assign research_path = "/zh/research/" %}
   {% else %}
     {% assign first_author_label = "First author" %}
     {% assign open_label = "Open paper" %}
+    {% assign video_label = "Watch the chamber simulation" %}
+    {% assign research_path = "/research/" %}
 {% endcase %}
 
 <div class="publication-list">
@@ -34,6 +44,9 @@
         </h3>
         <p class="publication-item__authors" lang="en" dir="ltr"><strong>{{ paper.first_author }}</strong>{{ paper.coauthors }}</p>
         <p class="publication-item__summary">{{ localized_summary }}</p>
+        {% if paper.video %}
+          <p class="publication-item__media"><a href="{{ research_path | relative_url }}#kist-cloud-chamber-simulation">{{ video_label }}<span aria-hidden="true"> →</span></a></p>
+        {% endif %}
       </div>
       <a class="publication-item__doi" href="{{ paper.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ open_label }}: {{ paper.title }}">
         <span>DOI</span>

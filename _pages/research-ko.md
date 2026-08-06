@@ -17,4 +17,8 @@ description: "구름 미세물리, 에어로졸-구름 상호작용, 입자 기�
   <li class="topic-item"><span class="topic-item__number">04</span><h2>에어로졸–구름 상호작용</h2><div class="topic-item__copy"><p>에어로졸 수농도와 조성, 난류 수송이 구름 구조, 강수 과정, 구름의 광학특성에 미치는 영향을 연구합니다.</p><p class="topic-item__meta">과정 · 에어로졸 · 난류 · 강수 · 광학특성</p></div></li>
 </ol>
 
+{% include research-video.html lang="ko" %}
+
+{% include holodec-viewer.html lang="ko" %}
+
 <section class="content-section" aria-labelledby="research-contact-heading"><div class="content-section__label"><p class="eyebrow">공동연구</p><h2 id="research-contact-heading">연구 문의</h2></div><div class="contact-panel"><h2>연구 질문과 공동연구 제안을 환영합니다.</h2><p>관련 모델링, 관측 또는 실험실 연구에 관해 편하게 연락해 주세요.</p><div class="page-actions"><a class="button-link" href="{{ '/ko/contact/' | relative_url }}">연락처</a></div></div></section>

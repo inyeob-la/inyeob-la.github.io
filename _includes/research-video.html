@@ -1,0 +1,77 @@
+{% assign video_lang = include.lang | default: page.lang | default: "en" %}
+{% case video_lang %}
+  {% when "ko" %}
+    {% assign video_eyebrow = "연구 시각화" %}
+    {% assign video_heading = "챔버 속 구름방울의 움직임" %}
+    {% assign video_title = "KIST 대류형 구름 챔버 시뮬레이션" %}
+    {% assign video_description = "KIST 대류형 구름 챔버를 재현한 3차원 수치실험으로, 챔버 내부의 공기 순환을 따라 구름방울이 이동하고 에어로졸 입자가 구름방울로 활성화되는 과정을 보여줍니다." %}
+    {% assign video_note = "수치모델 결과를 시각화한 영상이며, 실제 챔버를 촬영한 영상은 아닙니다." %}
+    {% assign video_meta = "3차원 입자 추적 · 12초" %}
+    {% assign video_paper = "관련 논문 보기" %}
+    {% assign video_fallback = "시뮬레이션 영상 열기" %}
+    {% assign video_aria = "KIST 대류형 구름 챔버의 구름방울 활성화와 순환 3차원 시뮬레이션" %}
+  {% when "ja" %}
+    {% assign video_eyebrow = "研究可視化" %}
+    {% assign video_heading = "チャンバー内を動く雲粒" %}
+    {% assign video_title = "KIST 対流型雲チャンバーシミュレーション" %}
+    {% assign video_description = "KIST 対流型雲チャンバーを再現した三次元数値実験で、チャンバー内の循環に沿った雲粒の移動と、エアロゾル粒子が雲粒へ活性化する過程を示します。" %}
+    {% assign video_note = "数値モデルの結果を可視化したものであり、実際のチャンバーを撮影した映像ではありません。" %}
+    {% assign video_meta = "三次元粒子追跡 · 12秒" %}
+    {% assign video_paper = "関連論文を開く" %}
+    {% assign video_fallback = "シミュレーション動画を開く" %}
+    {% assign video_aria = "KIST 対流型雲チャンバーにおける雲粒の活性化と循環の三次元シミュレーション" %}
+  {% when "ar" %}
+    {% assign video_eyebrow = "تصوير البحث" %}
+    {% assign video_heading = "حركة قطرات السحب داخل الحجرة" %}
+    {% assign video_title = "محاكاة حجرة السحب بالحمل الحراري في KIST" %}
+    {% assign video_description = "تُظهر هذه المحاكاة العددية ثلاثية الأبعاد لحجرة السحب بالحمل الحراري في KIST حركة القطرات مع دوران الهواء داخل الحجرة وتحول جسيمات الهباء الجوي إلى قطرات سحابية." %}
+    {% assign video_note = "هذا تصوير لنتائج نموذج عددي، وليس تسجيلًا مصورًا للحجرة الفعلية." %}
+    {% assign video_meta = "تتبّع جسيمات ثلاثي الأبعاد · 12 ثانية" %}
+    {% assign video_paper = "فتح البحث المرتبط" %}
+    {% assign video_fallback = "فتح فيديو المحاكاة" %}
+    {% assign video_aria = "محاكاة ثلاثية الأبعاد لتنشيط قطرات السحب ودورانها في حجرة السحب بالحمل الحراري في KIST" %}
+  {% when "zh" %}
+    {% assign video_eyebrow = "研究可视化" %}
+    {% assign video_heading = "云滴在云室中的运动" %}
+    {% assign video_title = "KIST 对流云室模拟" %}
+    {% assign video_description = "该三维数值模拟再现了 KIST 对流云室，展示云滴如何随云室内的空气环流运动，以及气溶胶粒子如何活化形成云滴。" %}
+    {% assign video_note = "本视频是数值模型结果的可视化，并非真实云室的拍摄画面。" %}
+    {% assign video_meta = "三维粒子追踪 · 12 秒" %}
+    {% assign video_paper = "查看相关论文" %}
+    {% assign video_fallback = "打开模拟视频" %}
+    {% assign video_aria = "KIST 对流云室中云滴活化与环流的三维模拟" %}
+  {% else %}
+    {% assign video_eyebrow = "Research visualization" %}
+    {% assign video_heading = "Cloud droplets in motion" %}
+    {% assign video_title = "KIST convection cloud chamber simulation" %}
+    {% assign video_description = "This three-dimensional numerical simulation of the KIST convection cloud chamber shows droplets moving with the chamber circulation and aerosol particles activating into cloud droplets." %}
+    {% assign video_note = "This is a visualization of numerical model output, not camera footage of the physical chamber." %}
+    {% assign video_meta = "Three-dimensional particle tracking · 12 seconds" %}
+    {% assign video_paper = "Open related paper" %}
+    {% assign video_fallback = "Open the simulation video" %}
+    {% assign video_aria = "Three-dimensional simulation of droplet activation and circulation in the KIST convection cloud chamber" %}
+{% endcase %}
+
+<section class="content-section research-media-section" id="kist-cloud-chamber-simulation" aria-labelledby="kist-video-heading">
+  <div class="content-section__label">
+    <p class="eyebrow">{{ video_eyebrow }}</p>
+    <h2 id="kist-video-heading">{{ video_heading }}</h2>
+  </div>
+  <figure class="research-media-card">
+    <div class="research-media-card__visual">
+      <video controls playsinline preload="metadata" poster="{{ '/images/kist-cloud-chamber-poster.webp' | relative_url }}" aria-label="{{ video_aria }}" aria-describedby="kist-video-note">
+        <source src="{{ '/assets/videos/kist-cloud-chamber-simulation.mp4' | relative_url }}" type="video/mp4">
+        <a href="{{ '/assets/videos/kist-cloud-chamber-simulation.mp4' | relative_url }}">{{ video_fallback }}</a>
+      </video>
+    </div>
+    <figcaption class="research-media-card__copy">
+      <p class="research-media-card__meta">{{ video_meta }}</p>
+      <h3>{{ video_title }}</h3>
+      <p>{{ video_description }}</p>
+      <p class="research-media-card__note" id="kist-video-note">{{ video_note }}</p>
+      <div class="page-actions">
+        <a class="button-link button-link--secondary" href="https://doi.org/10.5194/acp-26-5213-2026" target="_blank" rel="noopener noreferrer">{{ video_paper }}<span aria-hidden="true"> ↗</span></a>
+      </div>
+    </figcaption>
+  </figure>
+</section>

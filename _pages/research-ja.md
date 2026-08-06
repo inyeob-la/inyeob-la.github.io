@@ -17,4 +17,8 @@ description: "雲微物理、エアロゾル-雲相互作用、粒子ベース�
   <li class="topic-item"><span class="topic-item__number">04</span><h2>エアロゾル–雲相互作用</h2><div class="topic-item__copy"><p>エアロゾルの数濃度・組成と乱流輸送が、雲構造、降水過程、雲の光学特性に及ぼす影響を研究します。</p><p class="topic-item__meta">過程 · エアロゾル · 乱流 · 降水 · 光学特性</p></div></li>
 </ol>
 
+{% include research-video.html lang="ja" %}
+
+{% include holodec-viewer.html lang="ja" %}
+
 <section class="content-section" aria-labelledby="research-contact-heading"><div class="content-section__label"><p class="eyebrow">共同研究</p><h2 id="research-contact-heading">研究相談</h2></div><div class="contact-panel"><h2>研究に関するご質問や共同研究のご相談を歓迎します。</h2><p>関連するモデリング、観測、実験室研究についてお気軽にご連絡ください。</p><div class="page-actions"><a class="button-link" href="{{ '/ja/contact/' | relative_url }}">連絡先</a></div></div></section>
